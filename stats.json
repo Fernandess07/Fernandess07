@@ -1,5 +1,5 @@
 {
-  "contribuicoes": 488,
+  "contribuicoes": 490,
   "meses": [
     {
       "mes": "jan",
@@ -47,11 +47,11 @@
     },
     {
       "mes": "dez",
-      "n": 97
+      "n": 99
     }
   ],
   "commits": {
-    "logistica": 322,
+    "logistica": 324,
     "vps": 6
   }
 }
