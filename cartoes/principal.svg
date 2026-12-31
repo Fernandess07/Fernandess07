@@ -31,7 +31,7 @@
     <text x="244" y="121">pedro-fernandes</text>
   </g>
   <g class="in" style="animation-delay:.4s">
-    <text x="36" y="176" font-size="28" font-weight="700" fill="#c9d1d9">2757</text>
+    <text x="36" y="176" font-size="28" font-weight="700" fill="#c9d1d9">2804</text>
     <text x="112" y="176" font-size="13" fill="#8b949e">contribuições no último ano</text>
   </g>
   <rect class="barra" style="animation-delay:0.4s" x="434" y="162" width="23.666666666666668" height="3" rx="3" fill="url(#g)"/>
@@ -44,7 +44,7 @@
     <text x="540.8333333333334" y="183" text-anchor="middle" font-size="11" fill="#8b949e">abr</text>
 <rect class="barra" style="animation-delay:0.68s" x="560.6666666666666" y="162" width="23.666666666666668" height="3" rx="3" fill="url(#g)"/>
     <text x="572.5" y="183" text-anchor="middle" font-size="11" fill="#8b949e">mai</text>
-<rect class="barra" style="animation-delay:0.75s" x="592.3333333333334" y="161.34455618714472" width="23.666666666666668" height="3.655443812855269" rx="3" fill="url(#g)"/>
+<rect class="barra" style="animation-delay:0.75s" x="592.3333333333334" y="161.41816623821765" width="23.666666666666668" height="3.581833761782348" rx="3" fill="url(#g)"/>
     <text x="604.1666666666667" y="183" text-anchor="middle" font-size="11" fill="#8b949e">jun</text>
 <rect class="barra" style="animation-delay:0.8200000000000001s" x="624" y="162" width="23.666666666666668" height="3" rx="3" fill="url(#g)"/>
     <text x="635.8333333333334" y="183" text-anchor="middle" font-size="11" fill="#8b949e">jul</text>
@@ -54,7 +54,7 @@
     <text x="699.1666666666667" y="183" text-anchor="middle" font-size="11" fill="#8b949e">set</text>
 <rect class="barra" style="animation-delay:1.0300000000000002s" x="719" y="162" width="23.666666666666668" height="3" rx="3" fill="url(#g)"/>
     <text x="730.8333333333334" y="183" text-anchor="middle" font-size="11" fill="#8b949e">out</text>
-<rect class="barra" style="animation-delay:1.1s" x="750.6666666666667" y="152.63882815916048" width="23.666666666666668" height="12.361171840839527" rx="3" fill="url(#g)"/>
+<rect class="barra" style="animation-delay:1.1s" x="750.6666666666667" y="152.88774635818336" width="23.666666666666668" height="12.112253641816624" rx="3" fill="url(#g)"/>
     <text x="762.5000000000001" y="183" text-anchor="middle" font-size="11" fill="#8b949e">nov</text>
 <rect class="barra" style="animation-delay:1.17s" x="782.3333333333334" y="55" width="23.666666666666668" height="110" rx="3" fill="url(#g)"/>
     <text x="794.1666666666667" y="183" text-anchor="middle" font-size="11" fill="#8b949e">dez</text>
