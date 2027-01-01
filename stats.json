@@ -2,10 +2,6 @@
   "contribuicoes": 2804,
   "meses": [
     {
-      "mes": "jan",
-      "n": 3
-    },
-    {
       "mes": "fev",
       "n": 0
     },
@@ -48,6 +44,10 @@
     {
       "mes": "dez",
       "n": 2334
+    },
+    {
+      "mes": "jan",
+      "n": 0
     }
   ],
   "commits": {
